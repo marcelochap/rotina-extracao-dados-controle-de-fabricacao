@@ -1,0 +1,18 @@
+# Pastas de Segredo Industrial (Controles de Fabricação)
+/Controle de fabricação/
+/Controle de fabricações processados/
+/Controles de fabricação em PDF/
+
+# Pastas de Ambiente e Cache
+.env
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Outros
+.DS_Store
+.idea/
+.vscode/

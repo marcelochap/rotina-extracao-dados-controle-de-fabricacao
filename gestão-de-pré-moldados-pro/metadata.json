@@ -1,0 +1,5 @@
+{
+  "name": "Gestão de Pré-moldados Pro",
+  "description": "Webapp para extração de dados de planilhas de fabricação, gestão de custos e histórico de produção.",
+  "requestFramePermissions": []
+}
